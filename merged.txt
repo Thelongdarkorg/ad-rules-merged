@@ -7,8 +7,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-11-30 19:52:28 UTC+8
-! Total rules: 32522
+! Generated: 2026-12-02 03:33:08 UTC+8
+! Total rules: 32523
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 ||usnorbert.com^
@@ -28502,6 +28502,8 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||s3a.pstatp.com
 ||log-api.pangolin-sdk-toutiao-b.com
 ! ---------- 元素隐藏 (cosmetic) ----------
+projectinfinity-x.com#@#[class$="ads-container"]
+play.google.com#@#a[href^="intent://"]
 cloud.189.cn#@#.ad-container
 hax.co.id#@#.ad-box
 hax.co.id#@#.ad-wrapper
@@ -28760,7 +28762,6 @@ iplark.com##body > #capture-area ~ div[class]:empty
 118pan.com##.card.mt-2:nth-child(2)
 m.autohome.com.cn##section > ol
 xxooo.cf###overlay
-play.google.com#@#a[href^="intent://"]
 www.3ppp.net##DIV.bottom_fixed
 apkpure.net,apkpure.com##DIV.js-ad-slot
 dongmanhuayuan.myheartsite.com##.card-body
