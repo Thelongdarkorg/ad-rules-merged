@@ -7,8 +7,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-08 21:25:16 UTC+8
-! Total rules: 32539
+! Generated: 2026-12-09 23:04:15 UTC+8
+! Total rules: 32553
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 ||pemsrv.com^
@@ -7073,6 +7073,20 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||9fbank.com^
 ||shturl.cc/^
 ||shturl.cc/KeLGxh^
+||672163.coupons^
+||275976.coupons^
+||454751.coupons^
+||451515.coupons^
+||511051.lifestyle^
+||571001.lifestyle^
+||310715.coupons^
+||673171.coupons^
+||318453.coupons^
+||278174.coupons^
+||urlsc.trafficmanager.net^
+||cdng9d.vip^
+||wieuc.com^
+||1vztxr.com^
 ||tw35.cc^
 ||30es.cc^
 ||tw42.cc^
