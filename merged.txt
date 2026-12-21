@@ -7,8 +7,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-20 16:25:01 UTC+8
-! Total rules: 33051
+! Generated: 2026-12-21 17:10:09 UTC+8
+! Total rules: 33081
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 ||pemsrv.com^
@@ -8524,6 +8524,36 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||www.z6tq85dv.com^
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
+||deepseekmo.com.cn^
+||deepersk.com.cn^
+||adv-deepseek.com.cn^
+||deepseekdc.net^
+||deepseek-nw.com^
+||deepseekj.com.cn^
+||deepseek-hh.com.cn^
+||deepseek-ai-n785io6.gamma.site^
+||tubaapp.cn^
+||erfdiasl.com^
+||dbrg.tianjimedia.com^
+||tbtool-tx.com.cn^
+||tubagongju.cn^
+||tbtools.net^
+||tubatoolbox.cn^
+||tbtool.ijinshan.com^
+||tubatool.qingmo.net^
+||qudonggou.com^
+||downza.cn^
+||bear20.com^
+||tslcyh.cn^
+||sucaibar.com^
+||maiyadi.com^
+||2265.com^
+||ishaohuang.com^
+||hen360.com^
+||fengcv.cn^
+||sengfeng.cn^
+||wxxzwy.cn^
+||zuitie.cn^
 ‖*.chat.bilibili.com
 ||c.fa.jd.com^
 ||gia.jd.com^
