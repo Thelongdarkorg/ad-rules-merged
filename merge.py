@@ -48,7 +48,6 @@ WIDE_EXCEPTION_DENYLIST = {
 # 例外规则统一置于文件末尾，优先级最高，可覆盖前面的拦截规则
 FORCE_EXCEPTIONS = [
     "@@||jsapi.qq.com^",
-    "@@||qbdsp.html5.qq.com^",
 ]
 
 
