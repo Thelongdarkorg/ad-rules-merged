@@ -7,8 +7,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-25 17:11:55 UTC+8
-! Total rules: 33080
+! Generated: 2026-12-26 16:47:43 UTC+8
+! Total rules: 33085
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 ||pemsrv.com^
@@ -5058,6 +5058,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.partner.gifshow.com^
 ||ad.player.baidu.com^
 ||ad.qingting.fm^
@@ -5271,10 +5272,12 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||c.bidtoolads.com^
 ||c.etoolads.cn^
 ||c.evidon.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.kuaiduizuoye.com^
 ||c.sayhi.360.cn^
 ||c2.gdt.qq.com^
+||c3.gdt.qq.com^
 ||canvas-cdn.gdt.qq.com^
 ||catalog.fjwhcbsh.com^
 ||ccc-x.jd.com^
@@ -5599,6 +5602,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tencentmusic.com^
 ||report.tv.kohesport.qq.com^
 ||res.hubcloud.com.cn^
@@ -5628,6 +5632,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||saxysec.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk-track.66mobi.com^
 ||sdk.1rtb.net^
@@ -5646,6 +5651,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||sdkconf.avlyun.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
+||sdkg.fancyapi.com^
 ||sdklog.zhangyuyidong.cn^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkreport.e.qq.com^
@@ -5661,6 +5667,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
 ||sf16-static.i18n-pglstatp.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -5679,6 +5686,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||stat.dongqiudi.com^
 ||stat.y.qq.com^
 ||static-s.iqiyi.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||statsigapi.net^
 ||stg-data.ads.heytapmobi.com^
@@ -5717,6 +5725,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||tj.video.qq.com^
 ||tk.anythinktech.com^
 ||tk.statisticslinks.com^
+||tm.sigmob.cn^
 ||tmead.y.qq.com^
 ||tmeadcomm.y.qq.com^
 ||tmfmazu-wangka.m.qq.com^
@@ -5745,6 +5754,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||tracker-prd.aldi.com.cn^
 ||tracker.gitee.com^
 ||tracking-adnet.vivo.com.cn^
+||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
@@ -5758,12 +5768,14 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||uedas.qidian.com^
 ||uhabo.com^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulogjs.gifshow.com^
 ||umengacs.m.taobao.com^
 ||umengjmacs.m.taobao.com^
 ||umini.shujupie.com^
 ||union-mlog.bigda.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
+||union.eff.qq.com^
 ||unityads.unity3d.com^
 ||upc.zztfly.com^
 ||update.avlyun.sec.miui.com^
@@ -5776,6 +5788,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||utoken.umeng.com^
 ||v.110route.cn^
 ||v.adintl.cn^
+||v.gdt.qq.com^
 ||v1-ad.video.yximgs.com^
 ||v2-ad.video.yximgs.com^
 ||v2-api-channel-launcher.hismarttv.com^
@@ -5783,6 +5796,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||v2mi.gdt.qq.com^
 ||v3-ad.video.yximgs.com^
 ||v3.gdt.qq.com^
+||v3mi.gdt.qq.com^
 ||vd6.l.qq.com^
 ||vi.l.qq.com^
 ||video-ad.sm.cn^
@@ -5900,7 +5914,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||atdmt.com^
 ||bat.bing.com^
 ||bidswitch.net^
-||c3.gdt.qq.com^
 ||casalemedia.cn^
 ||casalemedia.com^
 ||ccrgt.com^
@@ -5992,8 +6005,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||tosv.bytedance.com^
 ||tv.qhdaohang.cn^
 ||union.baidu.com^
-||union.eff.qq.com^
-||v3mi.gdt.qq.com^
 ||waipian18.com^
 ||www.668mao.com^
 ||www.adintl.cn^
@@ -6295,7 +6306,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||bs.l.qq.com^
 ||btrace.qq.com^
 ||btrace.video.qq.com^
-||c.gdt.qq.com^
 ||c.ssp.qq.com^
 ||c2.l.qq.com^
 ||cache.wuji.qq.com^
@@ -6533,7 +6543,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||updatecenter.qq.com^
 ||uploadlog.p2p.qq.com^
 ||uu.qq.com^
-||v.gdt.qq.com^
 ||v6ii.gdt.qq.com^
 ||vatplat.gtimg.cn^
 ||vch.video.qq.com^
@@ -6827,7 +6836,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||sentry.kuaishou.com^
 ||tob-tracker.yximgs.com^
 ||tx-p2p.pull.yximgs.com^
-||ulog-sdk.ksapisrv.com^
 ||ulog.v6.gifshow.com^
 ||upload.ksapisrv.com^
 ||uploads*.gifshow.com^
@@ -15314,7 +15322,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||cdn.yunxish.com^
 ||v2.yunxish.com^
 ||sf*-fe-tos.pglstatp-toutiao.com^
-||sf6-fe-tos.pglstatp-toutiao.com^
 ||lf*-ad-union-sdk.pglstatp-toutiao.com^
 ||scc.bytedance.com^||apps.bytesfield.com^
 ||p*-ad-aweme.byteimg.com^
@@ -15333,7 +15340,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||rdelivery.qq.com^
 ||bid-adx2.vlion.cn^
 ||td-nexus.advlion.com^
-||tm.sigmob.cn^
 ||bid.adbiding.com^
 ||sdkconf.adbiding.com^
 ||sl.adbiding.com^
@@ -15347,7 +15353,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||ad-api.adn-plus.com.cn^
 ||adx-track.adn-plus.com.cn^
 ||ssp-track.adn-plus.com.cn^
-||report.shunchangzhixing.com^
 ||event.dashisx.com^
 ||resource.ad-scope.com.cn^
 ||adsdk.richmob.cn^
