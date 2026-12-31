@@ -7,8 +7,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-30 17:33:40 UTC+8
-! Total rules: 33985
+! Generated: 2026-12-31 17:36:02 UTC+8
+! Total rules: 33995
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 ||pemsrv.com^
@@ -5263,6 +5263,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||bid.shanghailingye.cn^
 ||bj-td-menta-01-callback.advlion.com^
 ||bj.ad.track.66mobi.com^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||bootpreload.uve.weibo.com^
 ||bootrealtime.uve.weibo.com^
@@ -5295,6 +5296,8 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||cdn.iads.unitychina.cn^
 ||cdn.liftoff-creatives.io^
 ||cdn.ynuf.aliapp.org^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
 ||cheka.biz.weibo.com^
@@ -5315,6 +5318,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||commercial.shouji.360.cn^
 ||config.chsmarttv.com^
 ||config.inmobi.com^
+||config.jpush.cn^
 ||cpc-service-square.aiclk.com^
 ||crash2.zhihu.com^
 ||crashlyticsreports-pa.googleapis.com^
@@ -5420,6 +5424,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||ifacelog.iqiyi.com^
 ||ifs.tanx.com^
 ||ii.gdt.qq.com^
+||im64.jpush.cn^
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
@@ -5439,9 +5444,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||ipv4.kkmh.com^
 ||irc.qubiankeji.com^
 ||ixav-cse.avlyun.com^
-||jiguang.cn^
 ||jp.ad.gameley.com^
-||jpush.cn^
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||jswebcollects.kugou.com^
@@ -5632,6 +5635,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||rtb.adxsenmeng.com^
 ||rtb.voiceads.cn^
 ||s.amazon-adsystem.com^
+||s.jpush.cn^
 ||s1.cdn-sg.advlion.com^
 ||s8t.teads.tv^
 ||saad.ms.zhangyue.net^
@@ -5686,6 +5690,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
 ||sigmob.com^
+||sis-ipv6.jpush.cn^
 ||skdisplay.jd.com^
 ||sl.hpplay.cn^
 ||slb-p2p.vcloud.ks-live.com^
@@ -5695,6 +5700,8 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||sngmta.qq.com^
 ||snowflake.qq.com^
 ||ssapi.anythinktech.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
 ||stat.dongqiudi.com^
@@ -5702,6 +5709,8 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||static-s.iqiyi.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||statsigapi.net^
 ||stg-data.ads.heytapmobi.com^
 ||stun.hitv.com^
@@ -5769,6 +5778,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||tracker-prd.aldi.com.cn^
 ||tracker.gitee.com^
 ||tracking-adnet.vivo.com.cn^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
@@ -5799,6 +5809,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||upgrade-update.hismarttv.com^
 ||uranus.jd.com^
 ||us.l.qq.com^
+||user.jpush.cn^
 ||usr-api.aiclk.com^
 ||utoken.umeng.com^
 ||v.110route.cn^
@@ -8618,7 +8629,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||fd2.qchannel03.cn^
 ||fun.360.cn^
 ||g.doubleclick.net^
-||im64.jpush.cn^
 ||ios-dc.51y5.net^
 ||jlpckj.com^
 ||kmwatsonc.telemetry.microsoft.com^
@@ -8854,6 +8864,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||data-dre.push.dbankcloud.com^
 ||data-drru.push.dbankcloud.com^
 ||gdmf.apple.com^
+||jpush.cn^
 ||mesu.apple.com^
 ||metrics-dra.dt.hicloud.com^
 ||metrics5.data.hicloud.com^
@@ -8911,6 +8922,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||h5c-oneid.gepush.com^
 ||ido.gepush.com^
 ||ido.getui.net^
+||jiguang.cn^
 ||lc.getui.com^
 ||news.push.126.net^
 ||newspush.sinajs.cn^
@@ -9334,7 +9346,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||q.z74d.com^
 ||report.csslcloud.net^
 ||reyun.com^
-||s.jpush.cn^
 ||s2s.adjust.cn^
 ||sbkh5.z74d.com^
 ||sdk-event.beizi.biz^
@@ -9351,7 +9362,6 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||shturl.cc/xEQ^
 ||shturl.cc/Z6^
 ||sigmob.cn^
-||sis-ipv6.jpush.cn^
 ||sjmxxwyvg.cc^
 ||so6ttl.vip^
 ||spst2.com^
